@@ -1,0 +1,36 @@
+
+# Data manipulation and analysis
+pandas
+numpy
+pyarrow
+
+# Visualization and statistics
+matplotlib
+seaborn
+scipy
+statsmodels
+
+# Machine Learning
+scikit-learn
+xgboost
+shap
+joblib
+
+# Data validation and configuration
+pydantic
+python-dotenv
+pyyaml
+
+# API and integration
+requests
+httpx
+
+# Testing
+pytest
+
+# Experiment tracking
+mlflow
+
+# GenAI foundations
+sentence-transformers
+transformers

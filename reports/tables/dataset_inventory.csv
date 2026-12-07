@@ -1,0 +1,10 @@
+file,exists,rows,columns,size_mb,status
+olist_customers_dataset.csv,True,99441,5,8.615,PASS
+olist_geolocation_dataset.csv,True,1000163,5,58.435,PASS
+olist_order_items_dataset.csv,True,112650,7,14.723,PASS
+olist_order_payments_dataset.csv,True,103886,5,5.51,PASS
+olist_order_reviews_dataset.csv,True,99224,7,13.782,PASS
+olist_orders_dataset.csv,True,99441,8,16.837,PASS
+olist_products_dataset.csv,True,32951,9,2.269,PASS
+olist_sellers_dataset.csv,True,3095,4,0.167,PASS
+product_category_name_translation.csv,True,71,2,0.002,PASS

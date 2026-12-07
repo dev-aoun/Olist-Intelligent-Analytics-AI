@@ -1,0 +1,5 @@
+table,column,rule,failed_rows
+items,price,Negative price,0
+items,freight_value,Negative freight value,0
+payments,payment_value,Negative payment value,0
+reviews,review_score,Review score outside 1-5,0

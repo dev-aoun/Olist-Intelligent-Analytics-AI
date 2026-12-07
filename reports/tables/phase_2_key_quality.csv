@@ -1,0 +1,9 @@
+table,candidate_key,missing_key_rows,duplicate_key_rows,total_rows
+customers,customer_id,0,0,99441
+orders,order_id,0,0,99441
+items,order_id + order_item_id,0,0,112650
+payments,order_id + payment_sequential,0,0,103886
+reviews,review_id,0,1603,99224
+products,product_id,0,0,32951
+sellers,seller_id,0,0,3095
+category_translation,product_category_name,0,0,71

@@ -1,0 +1,5 @@
+rule,comparable_rows,failed_rows
+approval_before_purchase,99281,0
+carrier_before_purchase,97658,166
+customer_delivery_before_purchase,96476,0
+customer_delivery_before_carrier,96475,23

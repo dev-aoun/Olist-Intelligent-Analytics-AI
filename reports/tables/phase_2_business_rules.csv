@@ -1,0 +1,8 @@
+rule,total_rows,failed_rows,description
+valid_order_status,99441,0,Order status must belong to the documented status set.
+positive_order_item_id,112650,0,Order item sequence must be positive.
+positive_payment_sequence,103886,0,Payment sequence must be positive.
+valid_payment_installments,103886,0,Payment installments must not be negative.
+valid_review_score,99224,0,Review scores must be between 1 and 5.
+non_negative_product_price,112650,0,Order item prices must not be negative.
+non_negative_freight,112650,0,Freight values must not be negative.

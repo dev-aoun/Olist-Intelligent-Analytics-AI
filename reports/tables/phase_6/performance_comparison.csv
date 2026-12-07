@@ -1,0 +1,13 @@
+Visual,Before_ms,After_ms,Change_ms,Change_pct
+Text box,125,84,-41,-32.8%
+Total Orders by order_status,912,245,-667,-73.1%
+Total Sales by customer_region,709,313,-396,-55.9%
+Slicer 1,907,216,-691,-76.2%
+Slicer 2,601,308,-293,-48.8%
+Slicer 3,959,213,-746,-77.8%
+Total Orders by year,863,306,-557,-64.5%
+Total Sales by Year-Month,449,304,-145,-32.3%
+Card 1,761,290,-471,-61.9%
+Card 2,898,292,-606,-67.5%
+Card 3,489,170,-319,-65.2%
+Card 4,871,265,-606,-69.6%

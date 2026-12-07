@@ -1,0 +1,8 @@
+relationship,parent_distinct_keys,child_rows,child_null_keys,unmatched_child_rows,matched_child_rows
+customers -> orders,99441,99441,0,0,99441
+orders -> order_items,99441,112650,0,0,112650
+orders -> payments,99441,103886,0,0,103886
+orders -> reviews,99441,99224,0,0,99224
+products -> order_items,32951,112650,0,0,112650
+sellers -> order_items,3095,112650,0,0,112650
+category_translation -> products,71,32951,610,13,32328

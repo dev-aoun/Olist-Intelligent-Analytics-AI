@@ -1,0 +1,6 @@
+column,original_non_null,invalid_after_parsing,missing_after_parsing
+order_purchase_timestamp,99441,0,0
+order_approved_at,99281,0,160
+order_delivered_carrier_date,97658,0,1783
+order_delivered_customer_date,96476,0,2965
+order_estimated_delivery_date,99441,0,0
