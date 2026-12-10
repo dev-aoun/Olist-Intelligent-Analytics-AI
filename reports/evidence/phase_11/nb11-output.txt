@@ -1,0 +1,80 @@
+Phase 11 run id: 1737d293-62bb-4f66-abfe-9fe2142b455f
+Started at (UTC): 2026-12-10 17:41:48.401416+00:00
+PASS — Gold — Total orders — expected 99441 — observed 99441
+PASS — Gold — Delivered orders — expected 96478 — observed 96478
+PASS — Gold — Late delivered orders — expected 7826 — observed 7826
+PASS — Gold — Late delivery rate — expected 0.0811 — observed 0.0811
+PASS — Gold — Total item value — expected 13591643.7 — observed 13591643.7
+PASS — Gold — Total freight — expected 2251909.54 — observed 2251909.54
+PASS — Gold — Total payment value — expected 16008872.12 — observed 16008872.12
+PASS — Gold — Items sold — expected 112650 — observed 112650
+PASS — Gold — Review records — expected 99224 — observed 99224
+PASS — Gold — Average review score — expected 4.09 — observed 4.09
+PASS — Gold — Average delivery days — expected 12.56 — observed 12.56
+PASS — Gold — Average delay days — expected -11.88 — observed -11.88
+PASS — Gold — dim_customer rows — expected 99441 — observed 99441
+PASS — Gold — dim_seller rows — expected 3095 — observed 3095
+PASS — Gold — dim_product rows — expected 32951 — observed 32951
+PASS — Gold — dim_date rows — expected 1315 — observed 1315
+PASS — Gold — fact_order_items rows — expected 112650 — observed 112650
+PASS — Gold — fact_order_payments rows — expected 103886 — observed 103886
+PASS — Gold — fact_order_reviews rows — expected 99224 — observed 99224
+Gold audit done.
+PASS — Phase 7 — Eligible orders — expected 95824 — observed 95824
+PASS — Phase 7 — Late orders — expected 7661 — observed 7661
+PASS — Phase 7 — On-time orders — expected 88163 — observed 88163
+PASS — Phase 7 — Late mean review — expected 2.57 — observed 2.57
+PASS — Phase 7 — On-time mean review — expected 4.29 — observed 4.29
+PASS — Phase 7 — Mean review difference — expected -1.73 — observed -1.73
+PASS — Phase 7 — Cohen's d — expected -1.45 — observed -1.45
+Phase 7 audit done.
+PASS — Phase 8 — Best model — expected Logistic Regression — observed Logistic Regression
+PASS — Phase 8 — Best model PR-AUC — expected 0.0985 — observed 0.0985
+PASS — Phase 8 — Best model ROC-AUC — expected 0.7298 — observed 0.7298
+PASS — Phase 8 — Best model F1 tuned — expected 0.1839 — observed 0.1839
+PASS — Phase 8 — Best model precision tuned — expected 0.1063 — observed 0.1063
+PASS — Phase 8 — Best model recall tuned — expected 0.6797 — observed 0.6797
+PASS — Phase 8 — Best model threshold tuned — expected 0.5629 — observed 0.5629
+PASS — Phase 8 — Scored orders — expected 96470 — observed 96470
+PASS — Phase 8 — High-risk orders — expected 21077 — observed 21077
+PASS — Phase 8 — Feature count — expected 27 — observed 27
+PASS — Phase 8 — Feature table columns — expected 33 — observed 33
+Phase 8 audit done.
+PASS — Phase 9 — Drift features — expected 27 — observed 27
+PASS — Phase 9 — Significant drift features — expected 5 — observed 5
+PASS — Phase 9 — Moderate drift features — expected 1 — observed 1
+PASS — Phase 9 — Low drift features — expected 21 — observed 21
+PASS — Phase 9 — Top PSI feature — expected purchase_month — observed purchase_month
+PASS — Phase 9 — Top PSI value — expected 6.893 — observed 6.893
+PASS — Phase 9 — Monitoring periods — expected 23 — observed 23
+PASS — Phase 9 — Low-performance months — expected 13 — observed 13
+PASS — Phase 9 — Low PR-AUC months — expected 8 — observed 8
+PASS — Phase 9 — Low F1 months — expected 13 — observed 13
+PASS — Phase 9 — Health scored total — expected 96470 — observed 96470
+PASS — Phase 9 — Health high-risk total — expected 21077 — observed 21077
+PASS — Phase 9 — Governance status — expected REVIEW_REQUIRED — observed REVIEW_REQUIRED
+PASS — Phase 9 — Recommendation status — expected RETRAINING_CONSIDERATION — observed RETRAINING_CONSIDERATION
+PASS — Phase 9 — Automatic retraining — expected False — observed False
+Phase 9 audit done.
+PASS — Phase 10 — RAG chunks — expected 40950 — observed 40950
+PASS — Phase 10 — QA questions — expected 15 — observed 15
+PASS — Phase 10 — Uncurated questions — expected 0 — observed 0
+PASS — Phase 10 — Recall@5 — expected 0.6056 — observed 0.6056
+PASS — Phase 10 — Recall@10 — expected 1.0 — observed 1.0
+PASS — Phase 10 — MRR — expected 0.8689 — observed 0.8689
+PASS — Phase 10 — nDCG@10 — expected 0.8883 — observed 0.8883
+PASS — Phase 10 — Factuality — expected 1.0 — observed 1.0
+PASS — Phase 10 — Latest evaluation rows — expected 15 — observed 15
+PASS — Phase 10 — Validation checks — expected 25 — observed 25
+PASS — Phase 10 — Validation failures — expected 0 — observed 0
+Phase 10 audit done.
+Saved phase11_integration_checks: 63 rows
+PASS: 63 | FAIL: 0
+PASS: Phase 11 execution logged.
+========================================
+FINAL PHASE 11 RESULT
+========================================
+Total checks: 63
+PASS: 63
+FAIL: 0
+PASS — All automated integration checks passed.
